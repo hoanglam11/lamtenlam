@@ -1,0 +1,75 @@
+/* Skip link */
+.skip-link{
+    position:absolute;
+    top:-40px;
+    left:0;
+    background:black;
+    color:white;
+    padding:8px;
+}
+
+.skip-link:focus{
+    top:0;
+}
+
+/* Navigation */
+nav{
+    display:inline-block;
+    width:80%;
+    background-color:#2c6e49;
+    padding:10px;
+}
+
+/* Comment rule for li */
+/*
+li{
+    display:inline;
+}
+*/
+
+/* Image inside nav */
+nav img{
+    width:10%;
+}
+
+/* Grid layout */
+.grid{
+    display:grid;
+    grid-template-columns:40% 40%;
+    justify-content:space-between;
+    align-items:center;
+    row-gap:20px;
+}
+
+/* Images inside grid */
+.grid img{
+    width:100%;
+}
+
+/* Flex layout */
+.flex{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-around;
+}
+
+/* Flex images */
+.flex img{
+    width:30%;
+}
+
+/* Basic styling */
+body{
+    font-family:Arial, sans-serif;
+}
+
+h1{
+    color:#1b4332;
+}
+
+footer{
+    background:#081c15;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
